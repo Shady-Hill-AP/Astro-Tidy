@@ -27,12 +27,18 @@ Under **Assets**, click `AstroTidy.exe`. There is nothing to install.
 **Sorts new sessions**
 - Drop in a folder, and AstroTidy sorts the images by target, filter, night and exposure
 - Matches darks and flats to your lights
+- Drop folders of darks, flats and biases straight onto the window. Every folder inside is searched
 - Skips images you already have
+
+**Sorts a folder of flats**
+- **Flat Sorter** sorts flats by date and filter
+- Tells one autorun from the next, and gives each its own folder
 
 **Tidies up older folders**
 - Shows your total exposure time for each target and filter, such as "Ha 4.2 h, OIII 1.5 h"
 - Finds duplicates, and damaged images that would spoil a stack
 - Sets aside raw flats, darks and bias frames only if you ask, and only when a master really matches them
+- Can keep one original set of flats for targets that share them
 - Can copy matching masters to targets that have none
 
 **Lets you check what was removed**
@@ -68,6 +74,11 @@ Under **Assets**, click `AstroTidy.exe`. There is nothing to install.
 2. Choose a **Destination Folder**.
 3. Click **Review & Sort Files**, check the list, and click **Make These Changes**.
 
+**To sort a folder of flats**
+1. On the **Flat Sorter** tab, drop your flats folder on the window.
+2. Check the list. Each line is one filter of one run.
+3. Click **Review & Sort Flats**, check the list, and click **Make These Changes**.
+
 **To tidy up older folders**
 1. On the **Legacy Archive Audit & Reorganizer** tab, choose the folder that holds your target folders.
 2. Click **Scan & Audit**. This only reads your files.
@@ -88,13 +99,20 @@ M 1
         Night_1
           300s
     Flats
+      H
+        Night_1
     Darks
+      300s
     Biases
     Master_Cal
   Stacked
   _Obstructed
   _Rejected
 ```
+
+Flats get the same night number as the lights from that night. Flats taken before noon count as the night before. [AstroPull](https://github.com/Shady-Hill-AP/AstroPull) uses the same folders, so you can use both apps on one target.
+
+The **Flat Sorter** tab makes its own folders, such as `2026-12-28\Run 1\H`.
 
 With the Siril layout, `lights`, `flats`, `darks`, `biases` and the script are all inside `Frames`. In Siril, set the working folder to `Frames`.
 
