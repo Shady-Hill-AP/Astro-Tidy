@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://github.com/Shady-Hill-AP/Astro-Tidy/releases/latest/download/AstroTidy.exe",
-  "notes": "Review every change before it happens, undo after restarting, Blink & Grade, Scan for Obstructions, Review Bad Frames, Review Removed Files, damaged image check, exposure totals and red night mode. Files are never overwritten."
+  "notes": "New Flat Sorter tab, drag and drop for darks, flats and biases, one original set of flats kept for targets that share them, AstroBin filter dropdown, and the same folders as AstroPull. A target's existing folder is always used."
 }
